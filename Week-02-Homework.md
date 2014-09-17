@@ -12,13 +12,14 @@ To explore the p5.js canvas drawing tools and methods.
 Submission Guidelines
 We will cover how to upload your files to Github in the next session.
 ### Grading
-* A - Complete drawing and demonstrates advanced knowledge of p5.js drawing API
-* B - Complete drawing and demonstrates basic knowledge of p5.js drawing API
-* C - Drawing is not complete
-* D - Basically a setup() and draw() functions
-* F - Did not attempt drawing
+* **A** - Complete drawing and demonstrates advanced knowledge of p5.js drawing API
+* **B** - Complete drawing and demonstrates basic knowledge of p5.js drawing API
+* **C** - Drawing is not complete
+* **D** - Basically a setup() and draw() functions
+* **F** - Did not attempt drawing
+
 ### Extra Credit
-Use a conditional if/else statement to make your character react to a mouse button press?
-Animate your character using arithmetic operators?
+* Use a conditional if/else statement to make your character react to a mouse button press?
+* Animate your character using arithmetic operators?
 
 
