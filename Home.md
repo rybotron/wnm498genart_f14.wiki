@@ -1,1 +1,1 @@
-Welcome to the wnm498genart_f14 wiki!
+# Generative Art & Creative Code Fall 2014
