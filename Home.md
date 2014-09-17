@@ -1,1 +1,1 @@
-## # Generative Art & Creative Code Fall 2014
+## Generative Art & Creative Code Fall 2014
