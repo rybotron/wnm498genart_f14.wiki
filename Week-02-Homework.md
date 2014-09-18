@@ -23,12 +23,12 @@ We will cover how to upload your files to Github in the next session.
 * Animate your character using arithmetic operators?
 
 ### Homework Links
-* Sam Evans: http://rybotron.github.io/wnm498genart_f14/week02/Homework/Sam_Evans_week2/index.html
-* Kristin Bessette: http://rybotron.github.io/wnm498genart_f14/week02/Homework/Bessette_week2/index.html
-* Hugo Baeta: http://rybotron.github.io/wnm498genart_f14/week02/Homework/baeta-week2/
-* Sam Ojling: http://rybotron.github.io/wnm498genart_f14/week02/Homework/Ojling_Week2/
-* Pelle Wisten: http://rybotron.github.io/wnm498genart_f14/week02/Homework/Wisten_Week2/
-* Gilmar Lira: http://gilmarlira.com/activity/
+* [Sam Evans](http://rybotron.github.io/wnm498genart_f14/week02/Homework/Sam_Evans_week2/)
+* [Kristin Bessette](http://rybotron.github.io/wnm498genart_f14/week02/Homework/Bessette_week2/)
+* [Hugo Baeta](http://rybotron.github.io/wnm498genart_f14/week02/Homework/baeta-week2/)
+* [Sam Ojling](http://rybotron.github.io/wnm498genart_f14/week02/Homework/Ojling_Week2/)
+* [Pelle Wisten](http://rybotron.github.io/wnm498genart_f14/week02/Homework/Wisten_Week2/)
+* [Gilmar Lira](http://gilmarlira.com/activity/)
 * Emilee Serafine: http://rybotron.github.io/wnm498genart_f14/week02/Homework/serafine_week2/
 * Scott Brookshire: http://rybotron.github.io/wnm498genart_f14/week02/Homework/Brookshire_Week2/
 * Tonson Pathompongpun: http://rybotron.github.io/wnm498genart_f14/week02/Homework/Pathompongpun_week2/
