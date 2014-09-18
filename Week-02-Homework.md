@@ -24,3 +24,5 @@ We will cover how to upload your files to Github in the next session.
 
 ### Homework Links
 * Please add your name and the link to your work here.
+
+Kristin Bessette : http://rybotron.github.io/wnm498genart_f14/week02/Homework/Bessette_week2/index.html
