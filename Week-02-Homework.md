@@ -27,3 +27,4 @@ We will cover how to upload your files to Github in the next session.
 
 * Kristin Bessette : http://rybotron.github.io/wnm498genart_f14/week02/Homework/Bessette_week2/index.html
 * Sam Ojling: http://rybotron.github.io/wnm498genart_f14/week02/Homework/Ojling_Week2/
+Pelle Wisten: http://rybotron.github.io/wnm498genart_f14/week02/Homework/Wisten_Week2/
