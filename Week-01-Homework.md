@@ -19,3 +19,6 @@ Please submit your file as a .pdf. Please name your file accordingly:
 _analysis_lastname.pdf_
 ### Due Date
 This assignment is due Thursday, September 11th.
+
+### Homework Links
+* [Hugo Baeta](http://rybotron.github.io/wnm498genart_f14/week01/Homework/baeta-week1.pdf)
