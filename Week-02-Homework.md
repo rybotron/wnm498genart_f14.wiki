@@ -29,3 +29,4 @@ We will cover how to upload your files to Github in the next session.
 * Sam Ojling: http://rybotron.github.io/wnm498genart_f14/week02/Homework/Ojling_Week2/
 * Pelle Wisten: http://rybotron.github.io/wnm498genart_f14/week02/Homework/Wisten_Week2/
 * Gilmar Lira: http://gilmarlira.com/activity/
+* Emilee Serafine: http://rybotron.github.io/wnm498genart_f14/week02/Homework/serafine_week2/
