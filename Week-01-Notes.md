@@ -37,3 +37,14 @@ The demoscene was tightly connected to the cracker network who removed copyright
 * https://www.youtube.com/watch?v=EAUprwhQTZY
 * https://www.youtube.com/watch?v=CZnz6jP7XRM
 
+## Resources
+[Nature of Code](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master)
+[p5.js](http://hello.p5js.org/)
+[Creative Applications](http://www.creativeapplications.net/)
+[Abandoned Art](http://abandonedart.org/)
+[Generator.x](http://www.generatorx.no/)
+[Data is Nature](http://dataisnature.com/)
+[Flight 404](http://www.flight404.com/blog/)
+[Dan Shiffman](http://www.shiffman.net/)
+[Dr Whoohoo](http://blog.drwoohoo.com/)
+[Memo](http://www.memo.tv/)
