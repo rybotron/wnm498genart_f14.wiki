@@ -1,4 +1,4 @@
-[Tonson Pathompongpun](http://rybotron.github.io/wnm498genart_f14/week02/Homework/Pathompongpun_week2/)## WNM 498 GenArt Week 02 Homework
+## WNM 498 GenArt Week 02 Homework
 * Assigned: September 11, 2014
 * Due Date: September 18, 2014
 
