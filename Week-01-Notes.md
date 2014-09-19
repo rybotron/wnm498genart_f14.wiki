@@ -27,3 +27,13 @@ We will introduce external factors to vary our creations. These can be mathemati
 * http://www.math.com/students/wonders/life/life.html
 * http://en.wikipedia.org/wiki/Conway's_Game_of_Life
 
+## Demoscene
+Generative Art grew out of hacking, which gave birth to a computer subculture called the Demoscene. Demos, as the were called, were audio / visual realtime presentations that were used to show-off a creators programming, artistic and / or musical skills. 
+
+Demos really came to life in the age of 8 bit computer, commodore 64’s and Atari 800s. The were created to push the limits of what the computer could do. The demos consisted of video card display hacks making them freak out and display crazy visuals, audio hacks to create sophisticated tunes, or 8bit artwork to display intricate block artworks or moving images.
+
+The demoscene was tightly connected to the cracker network who removed copyrights from software. Cracker groups used demos to give them a better presentation of their demos
+
+* https://www.youtube.com/watch?v=EAUprwhQTZY
+* https://www.youtube.com/watch?v=CZnz6jP7XRM
+
