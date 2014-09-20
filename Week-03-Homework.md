@@ -65,7 +65,7 @@ Then in your draw function you will call the method to show the ball which adds 
         ball.move();
     }
 
-Checkout the [example](https://github.com/rybotron/wnm498genart_f14/tree/gh-pages/week03/homework/example) in the homework folder to see the ball object in action. 
+Checkout the [example](https://github.com/rybotron/wnm498genart_f14/tree/gh-pages/week03/homework/example) in the homework folder to [see the ball object in action](http://rybotron.github.io/wnm498genart_f14/week03/homework/example/). 
 
 Also, you can use your illustration p5 sketch from last week by converting it to object literal notation. So, say I drew a lightbulb that turned off and on with the mouse click. My properties would be very similar to the ball example. It would have position properties, a show method to draw it to the screen, and an switch method that checked if the mouse was clicked or not.
 
