@@ -6,7 +6,7 @@
 
 ## It's based on Systems or Algorithms
 Everything we create in this class will have a set of rules, a system, or in computer science terms, an algorithm. This algorithm is a recipe for the design and possibly the execution of the artwork devised by the artist. It will include code, which in this class will primarily be html5 / css / javascript, variables, functions, expressions, and any other input that will structure the form the art will take.
-Algorithms tend to be deterministic, meaning that repeated executions result in the production of identical artworks. 99% of the time we don’t that.
+Algorithms tend to be deterministic, meaning that repeated executions result in the production of identical artworks.
 
 We will introduce external factors to vary our creations. These can be mathematical, computational, or generative. 
 * It could be a  conditional system, if it this happens then do this, else do this
