@@ -69,6 +69,9 @@ Checkout the [example](https://github.com/rybotron/wnm498genart_f14/tree/gh-page
 
 Also, you can use your illustration p5 sketch from last week by converting it to object literal notation. So, say I drew a lightbulb that turned off and on with the mouse click. My properties would be very similar to the ball example. It would have position properties, a show method to draw it to the screen, and an switch method that checked if the mouse was clicked or not.
 
+## Extra Credit
+* Use the [dat.GUI](http://workshop.chromeexperiments.com/examples/gui/#1--Basic-Usage) library to modify properties while your sketch is running
+
 ## Submission Guidelines
 * First sync the github repo by pressing the sync button in the Github app.
 * Name your homework folder "lastname_week03"
