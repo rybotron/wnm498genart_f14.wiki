@@ -6,4 +6,4 @@
 ### Homework
 * [Week 01 Homework](https://github.com/rybotron/wnm498genart_f14/wiki/Week-01-Homework)
 * [Week 02 Homework](https://github.com/rybotron/wnm498genart_f14/wiki/Week-02-Homework)
-* Week 03
+* [Week 03 Homework](https://github.com/rybotron/wnm498genart_f14/wiki/Week-03-Homework)
