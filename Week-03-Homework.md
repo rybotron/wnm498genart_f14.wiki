@@ -1,3 +1,8 @@
+## Part 1. Reading
+Read chapter 1 of the [Nature of Code](http://natureofcode.com/book/) or watch the [videos](https://vimeo.com/channels/natureofcode) and study the [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/introduction).
+
+## Part 2. Coding
+
 In this assignment, you'll be creating a JavaScript object based off of a real world thing. Use object literal notation to create the object. Plan your objects before writing code by listing out on paper what the object is, what properties it needs, and how it functions. For example: 
 
  _"I'm creating a Ball that has a specific type - "basketball", color - "brown", it has a certain size, a position in 2D space - x & y, that will move at varying rates of speed - xSpeed & ySpeed, and it will bounce off of the walls, ceiling, and floor"_
