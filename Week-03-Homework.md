@@ -1,3 +1,6 @@
+* Assigned: September 18, 2014
+* Due Date: September 25, 2014
+
 ## Part 1. Reading
 Read chapter 1 of the [Nature of Code](http://natureofcode.com/book/) or watch the [videos](https://vimeo.com/channels/natureofcode) and study the [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/introduction).
 
