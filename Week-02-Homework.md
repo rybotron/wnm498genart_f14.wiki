@@ -1,4 +1,3 @@
-## WNM 498 GenArt Week 02 Homework
 * Assigned: September 11, 2014
 * Due Date: September 18, 2014
 
