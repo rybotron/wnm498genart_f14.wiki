@@ -1,4 +1,3 @@
-
 * [The Art of Creative Coding](https://www.youtube.com/watch?v=eBV14-3LT-g)
 * [Computer programming for the beginner](https://vimeo.com/channels/introcompmedia)
 
@@ -15,7 +14,8 @@
  * [Tutorial: getting started with p5](https://github.com/lmccart/p5.js/wiki/Gettig-Started)
 
 
-### Mozilla Developer Network - Shared Knowledge for the open web
+### [Mozilla Developer Network](https://developer.mozilla.org/en-US/)
+* Shared Knowledge for the open web
 
 > The Mozilla Developer Network (MDN) is an evolving learning platform for Web technologies and the software that powers the Web, including:
 
