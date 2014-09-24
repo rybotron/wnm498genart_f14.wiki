@@ -15,7 +15,7 @@
 
 
 ### [Mozilla Developer Network](https://developer.mozilla.org/en-US/)
-* Shared Knowledge for the open web
+> Shared Knowledge for the open web
 
 > The Mozilla Developer Network (MDN) is an evolving learning platform for Web technologies and the software that powers the Web, including:
 
@@ -24,7 +24,16 @@ Open Web app development
 Firefox add-on development
 Firefox OS development
 
-The MDN is the definitive source for HTML5, CSS, APIs, and Javascript and will become your best friend!
+* The MDN is the definitive source for HTML5, CSS, APIs, and Javascript and will become your best friend!
+
+### A few Javascript Basics from the MDN:
+* [Values, Variables, & Literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Values,_variables,_and_literals)
+ * [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+ * [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)
+ * [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+ * [Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)
+ * [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)
+ * [Arrays](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
 
 ### What is p5.js?
 [p5.js Overview](https://github.com/lmccart/p5.js/wiki/p5.js-overview)
@@ -119,10 +128,12 @@ The MDN is the definitive source for HTML5, CSS, APIs, and Javascript and will b
 
 **Inserting the Canvas into a Div**
 
-* In your body of index.html:
+In your body of index.html:
+
 `<div id="c"></div>`
 
-* In your setup function of sketch.js
+In your setup function of sketch.js
+
     var myCanvas = createCanvas(500,500); //storing the canvas in a variable
     myCanvas.parent(“container”);
 
