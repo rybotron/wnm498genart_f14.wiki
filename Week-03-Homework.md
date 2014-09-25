@@ -88,3 +88,4 @@ Also, you can use your illustration p5 sketch from last week by converting it to
 
 ## Homework Links
 * Names and Links here...
+* [Ryan Jones] (https://github.com/rybotron/wnm498genart_f14/tree/gh-pages/week03/homework/Jones_Week3)
