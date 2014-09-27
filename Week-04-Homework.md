@@ -2,7 +2,7 @@
 
 This week's homework is inspired by NYU's creative JavaScript class. For this assignment you will be reinterpreting an interactive JavaScript piece you’ve found online.
 
-Find a JavaScript project/piece online that you like, choose some part of it to reinterpret/reproduce with p5.js. This does not need to be an exact replica, but rather, think of it like pulling out some chunk, breaking it down, and using it as the basis for creating your own sketch. Use at least one class(prototype) in your code.
+Find a JavaScript project/piece online that you like, choose some part of it to reinterpret/reproduce with p5.js. This does not need to be an exact replica, but rather, think of it like pulling out some chunk, breaking it down, and using it as the basis for creating your own sketch. **Use at least one class(prototype) in your code.**
 
 View the source of the project you've chosen using _command + option + u_ in Chrome or _command + u_ in Firefox. For Safari you must have the the “Show Develop menu in menu bar “option checked in Safari’s preferences under the advanced tab then the shortcut is _command + option + u_. 
 
