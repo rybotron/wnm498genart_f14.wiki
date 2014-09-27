@@ -43,7 +43,7 @@ Then, examine and analyze the JavaScript and see what pieces of the code you und
             break;
 	// It continue to line 235..
 
-This is the conditional that is assigning the keyboard presses to specific animations. We can do something very similar inside of a function keyPressed() or function keyTyped() in p5.js to create a new object using your prototype class and display it, trigger an animation, or any number of things. 
+This is the conditional that is assigning the keyboard presses to specific animations and sounds. We can do something very similar inside of a function keyPressed() or function keyTyped() in p5.js to create a new object using your prototype class and display it, trigger an animation, or any number of things. [Take a look at example 06 from this week.](https://github.com/rybotron/wnm498genart_f14/blob/gh-pages/week04/examples/06%20Animation%20Triggered/js/sketch.js)
 
 Many things you find may be built on top of another JS library, take some time to look around these and get a sense for how the functions and structure compares to p5.js.
 
