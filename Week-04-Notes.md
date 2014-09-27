@@ -74,14 +74,8 @@ Ball - size, position, type, color
 
     print(ballOneArgs.type); // prints "basketball" to the console
     print(ballTwoNoArgs.type); // prints "ball" to the console
-***
 
-## Scope
-* Global scope vs function scope
-* Scope of variable == region of program in which it’s defined.
-* Global variable has global scope (accessed anywhere).
-* Local variables exist within functions or classes, only defined within there.
-* Scope chain - nested functions can access all variables of enclosing scopes up the chain
+***
 
 ### Creating an instance
 * Creating a new object using the constructor
@@ -99,7 +93,26 @@ Ball - size, position, type, color
 
 ***
 
-### Prototype
+## Scope
+* Checkout the [Scope Cheatsheet](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Scope_Cheatsheet) from the MDN
+* Global scope vs function scope
+* Scope of variable == region of program in which it’s defined.
+* Global variable has global scope (accessed anywhere).
+* Local variables exist within functions or classes, only defined within there.
+
+***
+
+    var a = 1; // global variable attached to window
+    function gimmeA(){
+        var a = 10; // local or function scope variable
+        print(a);
+    }
+    gimmeA(); // will return 10
+    print(a); // will return 1;
+
+***
+
+## Prototype
 * All objects in JavaScript are descended from Object;
 
 ***
@@ -125,13 +138,13 @@ Ball - size, position, type, color
 ***
 
     Ball.prototype.color = null;
-ballOne.color = color(100, 255, 255)
+    ballOne.color = color(100, 255, 255)
 
 ***
 
 ### Adding methods with Prototype
-* To add Methods functions to your class definition, use the prototype object. 
 * As we saw in our Objects example in the homework last week, properties of an object can be functions
+* To add Methods functions to your class definition, use the prototype object. 
 * In this case, you are creating a new property of the Ball prototype called display, and setting it equal to a function you define.
 
 ***
