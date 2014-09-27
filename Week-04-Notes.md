@@ -10,7 +10,8 @@
 
 # Object Oriented Programming
 
-> MDN: Object-oriented programming is a using abstraction to create models based on the real world.
+> Object-oriented programming is a programming paradigm that uses abstraction to create models based on the real world. It uses several techniques from previously established paradigms, including modularity, polymorphism, and encapsulation. Today, many popular programming languages (such as Java, JavaScript, C#, C++, Python, PHP, Ruby and Objective-C) support object-oriented programming (OOP).
+[Intro to Object-Oriented Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript)
 
 * Abstraction reducing certain details to reveal only the important parts of an object. 
 Ball - size, position, type, color
