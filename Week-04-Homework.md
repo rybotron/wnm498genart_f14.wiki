@@ -43,7 +43,9 @@ Then, examine and analyze the JavaScript and see what pieces of the code you und
             break;
 	// It continue to line 235..
 
-We can use this for inspiration to use inside of a function keyPressed() or function keyTyped() in p5.js. Many things you find may be built on top of another JS library, take some time to look around these and get a sense for how the functions and structure compares to p5.js.
+This is the conditional that is assigning the keyboard presses to specific animations. We can do something very similar inside of a function keyPressed() or function keyTyped() in p5.js to create a new object using your prototype class and display it, trigger an animation, or any number of things. 
+
+Many things you find may be built on top of another JS library, take some time to look around these and get a sense for how the functions and structure compares to p5.js.
 
 Some places to start looking:
 * [two.js](http://jonobr1.github.io/two.js/)
