@@ -1,4 +1,3 @@
-
 ## Inserting the Canvas into a Div
 
 HTML:
@@ -7,7 +6,7 @@ HTML:
 
 JavaScript:
 
-    var myCanvas = createCanvas(500,500); //storing the canvas in a variable
+    var myCanvas = createCanvas(500,500);
     myCanvas.parent(“container”);
 
 ## Variables & Datatypes
