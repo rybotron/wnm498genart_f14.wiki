@@ -129,7 +129,7 @@ If the condition is true, execute the specified statement. If the condition is n
 ### Property accessors
 * Provide access to an object's properties by using the dot notation or the bracket notation.
 * Object literal notation
-* [Singleton Design Patter](http://robdodson.me/blog/2012/08/08/javascript-design-patterns-singleton/)
+* [Singleton Design Pattern](http://robdodson.me/blog/2012/08/08/javascript-design-patterns-singleton/)
 
 ### Namespace
 A container which allows developers to bundle all functionality under a unique, object-specific name. 
