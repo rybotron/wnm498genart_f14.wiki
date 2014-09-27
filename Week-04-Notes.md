@@ -238,3 +238,4 @@ Now that you have told SuperBall to use Ball as the template, you have to tell i
 ## Sources
 * [NYU Creative Javascript Week 02](https://github.com/lmccart/itp-creative-js/wiki/Week-2)
 * [Intro to Object Oriented JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript)
+* [Design Patterns Book](http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
