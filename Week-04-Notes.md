@@ -11,8 +11,8 @@
 # Object Oriented Programming
 
 > Object-oriented programming is a programming paradigm that uses abstraction to create models based on the real world. It uses several techniques from previously established paradigms, including modularity, polymorphism, and encapsulation. Today, many popular programming languages (such as Java, JavaScript, C#, C++, Python, PHP, Ruby and Objective-C) support object-oriented programming (OOP).
+- [Intro to Object-Oriented Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript)
 
-[Intro to Object-Oriented Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript)
 
 * Abstraction is reducing certain details to reveal only the important parts of an object. 
 Ball - size, position, type, color
@@ -20,23 +20,23 @@ Ball - size, position, type, color
 * We created a singleton with our original Ball object 
  * in order to create another object of the same type we would have to copy and paste all of the code
 
-## Prototype based programming design pattern
+### Prototype based programming design pattern
 > “Design patterns are reusable solutions to commonly occurring problems in software design”
-[Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
+- [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
 
-## Bad JS Form
+### Bad JS Form
 * Polluting the global namespace by defining a large number of variables in the global context
 * Modifying the Object class prototype (this is a particularly bad anti-pattern)
 * Using JavaScript in an inline form as this is inflexible
 
 
-## “Class”
+### “Class”
 * A Class is the template for building actual instances of objects - It defined the characteristics of that object
 * > ”Think of a class as the cookie cutter; the objects are the cookies themselves.” - Dan Shiffman
 * Unlike Java, Python and C++, JavaScript does not have classes. 
 * It uses functions as classes.
 
-## Defining a Class
+### Defining a Class
 * Defining a class is as simple as defining a function, this serves as the constructor.
 * Use a capital Letter, It is good practice to use to distinguish a class definition.
 
@@ -54,7 +54,7 @@ Ball - size, position, type, color
     }
 ***
 
-## Pass arguments
+### Pass arguments
 * You can also pass in arguments to set initial properties of an object within the constructor.
 
 ***
@@ -76,7 +76,7 @@ Ball - size, position, type, color
 * Local variables exist within functions or classes, only defined within there.
 * Scope chain - nested functions can access all variables of enclosing scopes up the chain
 
-## Creating an instance
+### Creating an instance
 * Creating a new object using the constructor
 * Use the new keyword
 * To create a new instance of an object obj we use the statement new obj
@@ -92,7 +92,7 @@ Ball - size, position, type, color
 
 ***
 
-## Prototype
+### Prototype
 * All objects in JavaScript are descended from Object;
 
 ***
@@ -110,7 +110,7 @@ Ball - size, position, type, color
 
 ***
 
-## Adding a property to a previously defined object
+### Adding a property to a previously defined object
 
 * This defines a property that is shared by all objects of the specified type, rather than by just one instance of the object.
 * The following code adds a color property to all objects of type ball, and then assigns a value to the color property of the object ballOne.
@@ -122,7 +122,7 @@ ballOne.color = color(100, 255, 255)
 
 ***
 
-## Adding methods with Prototype
+### Adding methods with Prototype
 * To add Methods functions to your class definition, use the prototype object. 
 * As we saw in our Objects example in the homework last week, properties of an object can be functions
 * In this case, you are creating a new property of the Ball prototype called display, and setting it equal to a function you define.
@@ -237,3 +237,4 @@ Now that you have told SuperBall to use Ball as the template, you have to tell i
 
 ## Sources
 * [NYU Creative Javascript Week 02](https://github.com/lmccart/itp-creative-js/wiki/Week-2)
+* [Intro to Object Oriented JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript)
