@@ -32,7 +32,7 @@ Ball - size, position, type, color
 
 ### “Class”
 * A Class is the template for building actual instances of objects - It defined the characteristics of that object
-* > ”Think of a class as the cookie cutter; the objects are the cookies themselves.” - Dan Shiffman
+* ”Think of a class as the cookie cutter; the objects are the cookies themselves.” - Dan Shiffman
 * Unlike Java, Python and C++, JavaScript does not have classes. 
 * It uses functions as classes.
 
@@ -56,17 +56,24 @@ Ball - size, position, type, color
 
 ### Pass arguments
 * You can also pass in arguments to set initial properties of an object within the constructor.
+* Arguments which are not provide become undefined
+ * If we don't pass the type argument into the next example it uses a conditional to see if type is undefined then this.type the value of "generic ball"
 
 ***
+
+    var ballOneArgs = new Ball("basketball");
+    var ballTwoNoArgs = new Ball();
 
     function Ball( type ){
         this.xPos = 0;
         this.yPos = 0;
         this.xSpeed = 5;
         this.ySpeed = 5; 
-        this.type = type;
+        this.type = type || "ball"; 
     }
 
+    print(ballOneArgs.type); // prints "basketball" to the console
+    print(ballTwoNoArgs.type); // prints "ball" to the console
 ***
 
 ## Scope
