@@ -154,9 +154,9 @@ ballOne.color = color(100, 255, 255)
 
 ***
 
-    car0.display();
-    car0.move();
-    car0.setXSpeed(10);
+    ballOne.display();
+    ballOne.move();
+    ballOne.setXSpeed(10);
 
 ***
 
@@ -232,3 +232,6 @@ Now that you have told SuperBall to use Ball as the template, you have to tell i
         fill(this.color);
         ellipse(this.xPos, this.yPos, this.size, this.size);
     }
+
+## Sources
+* [NYU Creative Javascript Week 02](https://github.com/lmccart/itp-creative-js/wiki/Week-2)
