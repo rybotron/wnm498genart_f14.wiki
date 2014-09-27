@@ -26,8 +26,8 @@ Ball - size, position, type, color
 
 ### Bad JS Form
 * Polluting the global namespace by defining a large number of variables in the global context
-* Modifying the Object class prototype (this is a particularly bad anti-pattern)
-* Using JavaScript in an inline form as this is inflexible
+* Modifying the Object class prototype
+* Using JavaScript as inline HTML creates cluttered pages and inflexible code  
 
 
 ### “Class”
