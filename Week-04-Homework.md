@@ -69,3 +69,4 @@ Some places to start looking:
 
 * [June Kim] (http://rybotron.github.io/wnm498genart_f14/week04/homework/Kim_Week04/tomatoBomb/)
 * [Alexis Britt] (http://rybotron.github.io/wnm498genart_f14/week04/homework/Britt_Week04)
+* [Scott Brookshire] (http://rybotron.github.io/wnm498genart_f14//week04/homework/Brookshire_Week4/)
