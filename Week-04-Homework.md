@@ -1,2 +1,2 @@
 Updating...
-[Sam Ojling](http://rybotron.github.io/wnm498genart_f14//week04/homework/Ojling_Week4/)
+*[Sam Ojling](http://rybotron.github.io/wnm498genart_f14//week04/homework/Ojling_Week4/)
