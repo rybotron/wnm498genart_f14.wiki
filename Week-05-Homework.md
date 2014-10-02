@@ -17,7 +17,7 @@ While you are listening create a plan for the animation. Sketch out ideas and jo
 * In that folder include your animation and code plan as a formatted .md markdown file.
 
 ### Extra Credit
-* Start the track in the middle and fade the track in and out using fade(vol, rampTime, tFromNow)
+* Fade the track in and out using fade(vol, rampTime, tFromNow)
 * Use reverb or another audio filter
 * Speed up and slow down the song and/or animation
 
