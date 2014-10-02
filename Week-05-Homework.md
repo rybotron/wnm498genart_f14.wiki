@@ -12,13 +12,14 @@ While you are listening create a plan for the animation. Sketch out ideas and jo
 * Choose 1:00 of a song you would like to visualize
 * You must use at least two prototype classes to create your animations
 * Trigger the animations using both amplitude and frequency
-* Sequence animations a specific times in the song
+* Sequence animations at specific times in the song
 * Upload to the repo a completed p5.js visualization with audio
 * In that folder include your animation and code plan as a formatted .md markdown file.
 
 ### Extra Credit
 * Start the track in the middle and fade the track in and out using fade(vol, rampTime, tFromNow)
 * Use reverb or another audio filter
+* Speed up and slow down the song and/or animation
 
 ### Reference
 * [p5.js learn](http://p5js.org/learn/) See the audio section
