@@ -222,7 +222,7 @@ Ball - size, position, type, color
 
 ## Inheritance
 * All objects in JavaScript inherit from at least one other object. 
-* Inherit from Number.prototype.toString()
+* Example: A Javascript number inherits from Number.prototype.toString()
 
 ***
 
