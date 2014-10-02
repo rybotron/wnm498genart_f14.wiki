@@ -95,5 +95,5 @@ Also, you can use your illustration p5 sketch from last week by converting it to
 * [June Kim] (http://rybotron.github.io/wnm498genart_f14/week03/homework/Kim_Week03/)
 * [Tonson Pathompongpun](http://rybotron.github.io/wnm498genart_f14/week03/homework/Pathompongpun_Week03/)
 * [Scott Brookshire](http://rybotron.github.io/wnm498genart_f14//week03/homework/Brookshire_Week3/)
-
+* [Sam Evans](http://rybotron.github.io/wnm498genart_f14/week03/homework/Sam_Evans_week3/)
 
