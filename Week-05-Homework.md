@@ -12,7 +12,7 @@ While you are listening create a plan for the animation. Sketch out ideas and jo
 * Choose 1:00 of a song you would like to visualize
 * You must use at least two prototype classes to create your animations
 * Trigger the animations using both amplitude and frequency
-* Sequence animations at specific times in the song
+* Sequence animations at specific times in the song by using conditionals and .currentTime()
 * Upload to the repo a completed p5.js visualization with audio
 * In that folder include your animation and code plan as a formatted .md markdown file.
 
