@@ -13,7 +13,7 @@ While you are listening create a plan for the animation. Sketch out ideas and jo
 * You must use at least two prototype classes to create your animations
 * Trigger the animations using both amplitude and frequency
 * Sequence animations a specific times in the song
-* Upload to the rep a completed p5.js visualization with audio
+* Upload to the repo a completed p5.js visualization with audio
 * In that folder include your animation and code plan as a formatted .md markdown file.
 
 ### Extra Credit
