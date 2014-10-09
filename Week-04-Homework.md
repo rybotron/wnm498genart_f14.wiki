@@ -71,3 +71,4 @@ Some places to start looking:
 * [Alexis Britt] (http://rybotron.github.io/wnm498genart_f14/week04/homework/Britt_Week04)
 * [Gilmar Lira] (http://rybotron.github.io/wnm498genart_f14//week04/homework/lira_week4/index.html)
 * [Scott Brookshire] (http://rybotron.github.io/wnm498genart_f14//week04/homework/Brookshire_Week4/)
+* [Sam Ojling](http://rybotron.github.io/wnm498genart_f14//week04/homework/Ojling_Week4/)
