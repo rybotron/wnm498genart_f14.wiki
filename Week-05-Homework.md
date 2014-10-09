@@ -22,5 +22,6 @@ While you are listening create a plan for the animation. Sketch out ideas and jo
 * Your name and link to your project here
 * [Ryan Jones] (https://rybotron.github.io/wnm498genart_f14/week05/homework/Jones_Week05)
 * [June Kim] (https://rybotron.github.io/wnm498genart_f14/week05/homework/kim_week05/index.html)
+* [Hugo Baeta] (https://rybotron.github.io/wnm498genart_f14/week05/homework/babeta_week05)
 
 
