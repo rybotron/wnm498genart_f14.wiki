@@ -97,4 +97,5 @@ Also, you can use your illustration p5 sketch from last week by converting it to
 * [Scott Brookshire](http://rybotron.github.io/wnm498genart_f14//week03/homework/Brookshire_Week3/)
 * [Sam Evans](http://rybotron.github.io/wnm498genart_f14/week03/homework/Sam_Evans_week3/)
 * [Kristin Bessette](http://rybotron.github.io/wnm498genart_f14/week03/homework/Bessette_Week3/)
+* [Emilee Serafine](http://rybotron.github.io/wnm498genart_f14/week03/homework/Serafine_Week3)
 
