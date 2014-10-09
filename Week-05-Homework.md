@@ -20,7 +20,7 @@ While you are listening create a plan for the animation. Sketch out ideas and jo
 
 ### Homework Links
 * Your name and link to your project here
-* [Ryan Jones] (https://rybotron.github.io/wnm498genart_f14/week04/homework/Jones_Week05)
+* [Ryan Jones] (https://rybotron.github.io/wnm498genart_f14/week05/homework/Jones_Week05)
 
 
 
