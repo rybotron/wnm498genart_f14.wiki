@@ -26,3 +26,4 @@ While you are listening create a plan for the animation. Sketch out ideas and jo
 * [Gianluca Martini] (http://rybotron.github.io/wnm498genart_f14//week05/homework/Martini_week05/)
 * [Emilee Serafine] (http://rybotron.github.io/wnm498genart_f14/week05/homework/Emilee_week5)
 * [Scott Brookshire] (http://rybotron.github.io/wnm498genart_f14/week05/homework/brookshire_week5)
+* [Pelle Wisten] (http://rybotron.github.io/wnm498genart_f14/week05/homework/pelle_week05)
