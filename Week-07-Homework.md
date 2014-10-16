@@ -32,6 +32,7 @@ The leaves are changing colors on the trees, farmers are harvesting their crops,
 ## Submission Guidelines for Part 1 of 2
 * Your written story
 * UX flow
+* Task list
 * Create your github repo and github io branch and share with your partner
 * Create a readme.md with
  * Who it was created by
