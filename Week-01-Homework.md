@@ -22,3 +22,4 @@ This assignment is due Thursday, September 11th.
 
 ### Homework Links
 * [Hugo Baeta](http://rybotron.github.io/wnm498genart_f14/week01/Homework/baeta-week1.pdf)
+* [Emilee Serafine](http://rybotron.github.io/wnm498genart_f14/week01/Homework/serafine_week1.pdf)

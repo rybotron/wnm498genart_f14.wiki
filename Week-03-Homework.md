@@ -90,7 +90,12 @@ Also, you can use your illustration p5 sketch from last week by converting it to
 * Names and Links here...
 * [Ryan Jones] (http://rybotron.github.io/wnm498genart_f14//week03/homework/Jones_Week3/)
 * [Pelle Wisten] (http://rybotron.github.io/wnm498genart_f14//week03/homework/Wisten_Week03/)
-* [Sam Ojling] (http://rybotron.github.io/wnm498genart_f14//week03/homework/Ojling_Week3/)
-* [Gianluca Martini] (http://rybotron.github.io/wnm498genart_f14//week03/homework/Martini_Week3/)
+* [Sam Ojling] (http://rybotron.github.io/wnm498genart_f14/week03/homework/Ojling_Week3/)
 * [June Kim] (http://rybotron.github.io/wnm498genart_f14/week03/homework/Kim_Week03/)
+* [Gianluca Martini] (http://rybotron.github.io/wnm498genart_f14/week03/homework/Martini_week03/)
 * [Tonson Pathompongpun](http://rybotron.github.io/wnm498genart_f14/week03/homework/Pathompongpun_Week03/)
+* [Scott Brookshire](http://rybotron.github.io/wnm498genart_f14//week03/homework/Brookshire_Week3/)
+* [Sam Evans](http://rybotron.github.io/wnm498genart_f14/week03/homework/Sam_Evans_week3/)
+* [Kristin Bessette](http://rybotron.github.io/wnm498genart_f14/week03/homework/Bessette_Week3/)
+* [Emilee Serafine](http://rybotron.github.io/wnm498genart_f14/week03/homework/Serafine_Week3)
+

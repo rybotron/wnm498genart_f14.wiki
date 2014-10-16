@@ -65,4 +65,11 @@ Some places to start looking:
 * Then add your name and link to the project at the bottom of the wiki entry
 
 ## Homework Links
-* Add your your name and the link to your sketch as well as a link the piece you analyzed
+* Add your your name and the link to your sketch as well as a link the piece remixed
+* [Ryan Jones] (https://rybotron.github.io/wnm498genart_f14/week04/homework/Jones_week4)
+* [June Kim] (http://rybotron.github.io/wnm498genart_f14/week04/homework/Kim_Week04/tomatoBomb/)
+* [Gianluca Martini] (http://rybotron.github.io/wnm498genart_f14//week04/homework/Martini_Week4/)
+* [Alexis Britt] (http://rybotron.github.io/wnm498genart_f14/week04/homework/Britt_Week04)
+* [Gilmar Lira] (http://rybotron.github.io/wnm498genart_f14//week04/homework/lira_week4/index.html)
+* [Scott Brookshire] (http://rybotron.github.io/wnm498genart_f14//week04/homework/Brookshire_Week4/)
+* [Sam Ojling](http://rybotron.github.io/wnm498genart_f14//week04/homework/Ojling_Week4/)
