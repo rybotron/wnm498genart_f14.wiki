@@ -26,5 +26,4 @@ Lastly, add color to your elements and background that fit mood and vibe of the 
 
 ### Homework Links
 * [Emilee Serafine] (http://rybotron.github.io/wnm498genart_f14/week05/homework/serafine_week6)
-
-
+* [Sam Evans] (http://rybotron.github.io/wnm498genart_f14/week05/homework/sam_evans_week6)
