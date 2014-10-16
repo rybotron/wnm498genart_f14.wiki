@@ -1,6 +1,13 @@
 ## Generative Art & Creative Code Fall 2014
 
+### Lecture Notes
+* [Week 01 Notes](https://github.com/rybotron/wnm498genart_f14/wiki/Week-01-Notes)
+* [Week 02 Notes](https://github.com/rybotron/wnm498genart_f14/wiki/Week-02-Notes)
+* [Week 03 Notes](https://github.com/rybotron/wnm498genart_f14/wiki/Week-03-Notes)
+* [Week 04 Notes](https://github.com/rybotron/wnm498genart_f14/wiki/Week-04-Notes)
+
 ### Homework
-* [Week 01](https://github.com/rybotron/wnm498genart_f14/wiki/Week-01-Homework)
-* [Week 02](https://github.com/rybotron/wnm498genart_f14/wiki/Week-02-Homework)
-* Week 03
+* [Week 01 Homework](https://github.com/rybotron/wnm498genart_f14/wiki/Week-01-Homework)
+* [Week 02 Homework](https://github.com/rybotron/wnm498genart_f14/wiki/Week-02-Homework)
+* [Week 03 Homework](https://github.com/rybotron/wnm498genart_f14/wiki/Week-03-Homework)
+* [Week 04 Homework](https://github.com/rybotron/wnm498genart_f14/wiki/Week-04-Homework)
