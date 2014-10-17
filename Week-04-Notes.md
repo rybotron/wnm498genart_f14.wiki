@@ -246,7 +246,7 @@ Ball - size, position, type, color
 ### Specify inheritance
 Use ball as the template and inherit all the properties and methods from Ball
 
-    Superball.prototype = Object.create(Person.prototype);
+    Superball.prototype = Object.create(Ball.prototype);
 
 ### Reset constructor
 Now that you have told SuperBall to use Ball as the template, you have to tell it NOT to use the Ball constructor, to use it's own instead.
