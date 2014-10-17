@@ -25,5 +25,6 @@ Lastly, add color to your elements and background that fit mood and vibe of the 
 * [p5.js learn](http://p5js.org/learn/) See the audio section
 
 ### Homework Links
-* [Emilee Serafine] (http://rybotron.github.io/wnm498genart_f14/week05/homework/serafine_week6)
-* [Sam Evans] (http://rybotron.github.io/wnm498genart_f14/week05/homework/sam_evans_week6)
+* [Emilee Serafine] (http://rybotron.github.io/wnm498genart_f14/week06/homework/serafine_week6)
+* [Sam Evans] (http://rybotron.github.io/wnm498genart_f14/week06/homework/sam_evans_week6)
+* [Hugo Baeta] (http://rybotron.github.io/wnm498genart_f14/week06/homework/baeta_week06/)
