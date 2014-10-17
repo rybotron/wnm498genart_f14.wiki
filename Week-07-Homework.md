@@ -46,3 +46,6 @@ The leaves are changing colors on the trees, farmers are harvesting their crops,
  * Dependencies and libraries you used to create the project as well as links 
  * Cite all sources
 * Start coding!
+
+## Homework Links
+[Hugo Baeta &amp; Tonson Pine](https://github.com/hugobaeta/riteofspring)
