@@ -5,7 +5,7 @@ The leaves are changing colors on the trees, farmers are harvesting their crops,
 ### 1. Map out the components for your piece and determine your code structure
 
 **Example:**
-Our project has:
+##### Our project has:
  * Color Palettes
   * Colors for each season
  * Animations 
@@ -15,7 +15,7 @@ Our project has:
  * Interactions: mouse, touch, sound, and/or video
  * Sound effects and music
 
-Our code will need:
+##### Our code will need:
  * An a object literal or [module](http://toddmotto.com/mastering-the-module-pattern/)
   * color palette for each season
   * tweens for each animation
