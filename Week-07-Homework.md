@@ -48,3 +48,4 @@ The leaves are changing colors on the trees, farmers are harvesting their crops,
 
 ## Homework Links
 [Hugo Baeta &amp; Tonson Pine](https://github.com/hugobaeta/riteofspring)
+[Pelle Wisten &amp; Sam Ojling](https://github.com/pelander/gradient-weather)
