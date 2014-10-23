@@ -15,7 +15,6 @@ The leaves are changing colors on the trees, farmers are harvesting their crops,
  * 1 finger will be the lightest - 4 fingers being gale force winds
  * The tree will be drawn using shapes in p5.js, or two.js
  * Leaves will be a particle system with location, velocity, and acceleration
-
  * Continuing mapping out each function, method, property of your code
 
 ### 3. Assign tasks to each other of who will be building what.
