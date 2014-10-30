@@ -1,1 +1,1 @@
-#Two.js and Basic Alogrithms
+# Planning your Code & Two.js
