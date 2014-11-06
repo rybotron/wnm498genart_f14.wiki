@@ -21,4 +21,4 @@ The leaves are changing colors on the trees, farmers are harvesting their crops,
 
 ## Homework Links
 * Links here!
-* [Frozen : Gilmar Lira & Kristin Bessette] (https://github.com/kristinbessette/GenArt498-FrozenInfection.git) 
+* [Frozen : Gilmar Lira & Kristin Bessette] (http://kristinbessette.github.io/GenArt498-FrozenInfection/) 
