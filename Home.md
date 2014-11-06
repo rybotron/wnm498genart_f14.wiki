@@ -10,6 +10,7 @@
 * [Week 07 Notes](https://github.com/rybotron/wnm498genart_f14/wiki/Week-07-Notes)
 * [Week 08 Notes](https://github.com/rybotron/wnm498genart_f14/wiki/Week-08-Notes)
 * [Week 09 Notes](https://github.com/rybotron/wnm498genart_f14/wiki/Week-09-Notes)
+* [Week 10 Notes](https://github.com/rybotron/wnm498genart_f14/wiki/Week-10-Notes)
 
 ### Homework
 * [Week 01 Homework](https://github.com/rybotron/wnm498genart_f14/wiki/Week-01-Homework)
