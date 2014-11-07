@@ -14,7 +14,7 @@ Examples of completion:
 * Your grade will be determined by the level of completion of this project.
 
 ## Completion is...
-The end of a day, month, year, or a decade. It's the end of a lecture, a homework assignment, a final project. It is a state of being complete. However, it is not just an ending, it can also bring new beginnings. For example, when you graduate you will be beginning a new chapter in your life, when a moon it begins to wane, or when you finish eating a sandwich, you're full. Completion brings change.
+The end of a day, month, year, or a decade. It's the end of a lecture, a homework assignment, a final project. It is a state of being complete. However, it is not just an ending, it can also bring new beginnings. For example, when you graduate you will be beginning a new chapter in your life, after a full moon it begins to wane, or when you finish eating a sandwich, you're full. Completion brings change.
 
 For part 1 of your completion final project you will define what completion means to you and create a moodboard around this definition. 
 
