@@ -41,8 +41,7 @@ Create a moodboard around your idea of completion using InDesign or Illustrator.
 
 ***
 
-Next week you will share your definitions of completion, preliminary research, and ideas for the project with the class. After that, you will be given the opportunity to choose your teammates for the project. Groups must be
-
+Next week you will share your definitions of completion, preliminary research, and ideas for the project with the class. After that, you will be given the opportunity to choose your teammates for the project. 
 ***
 
 
