@@ -19,7 +19,7 @@ The end of a day, month, year, or a decade. It's the end of a lecture, a homewor
 For part 1 of your completion final project you will define what completion means to you and create a moodboard around this definition. 
 
 ### What does it mean to you?
-Using InDesign or Illustrator create a pleasing layout and answer these questions:
+Using InDesign or Illustrator create a visually appealing layout and answer these questions:
 
 * In your own words, what is completion?
 * What makes something complete?
