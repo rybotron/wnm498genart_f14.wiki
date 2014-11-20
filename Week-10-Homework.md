@@ -55,3 +55,7 @@ Next week you will share your definitions of completion, preliminary research, a
 * Completing an interactive piece you are proud of.
 * Challenging yourself to learn new techniques and libraries.
 * Showing your piece in the gallery of the Web & New Media department.
+
+
+## Links
+*[Hugo Baeta - Completion: How do you measure a year?](https://rybotron.github.io/wnm498genart_f14/week10/homework/baeta_week10/hugobaeta-final-proposal.pdf)
