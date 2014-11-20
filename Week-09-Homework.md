@@ -24,3 +24,4 @@ The leaves are changing colors on the trees, farmers are harvesting their crops,
 * [Frozen : Gilmar Lira & Kristin Bessette] (http://kristinbessette.github.io/GenArt498-FrozenInfection/)
 * [Autumn Sky : Alexis Britt] (http://alexisbritt.github.io/autumn-sky/)
 * [Rite of Spring: Hugo Baeta & Tonson Pine](http://hugobaeta.github.io/riteofspring/www/index.html)
+* [Seasons: Sam + Emilee] (http://rybotron.github.io/wnm498genart_f14/week10/homework/Sam_Em_midterm)
