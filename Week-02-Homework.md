@@ -33,7 +33,7 @@ We will cover how to upload your files to Github in the next session.
 * Scott Brookshire: http://rybotron.github.io/wnm498genart_f14/week02/Homework/Brookshire_Week2/
 * Tonson Pathompongpun: http://rybotron.github.io/wnm498genart_f14/week02/Homework/Pathompongpun_week2/
 * June Kim http://rybotron.github.io/wnm498genart_f14/week02/Homework/Kim_Week02/index.html
-* Alexis Britt http://rybotron.github.io/wnm498genart_f14/week02/Homework/britt_week02/index.html
+* Alexis Britt: http://rybotron.github.io/wnm498genart_f14/week02/Homework/britt_week02/index.html
 =======
 * [Sam Evans](http://rybotron.github.io/wnm498genart_f14/week02/Homework/Sam_Evans_week2/)
 * [Kristin Bessette](http://rybotron.github.io/wnm498genart_f14/week02/Homework/Bessette_week2/)
