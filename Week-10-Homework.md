@@ -58,7 +58,7 @@ Next week you will share your definitions of completion, preliminary research, a
 
 
 ## Links
-*[Hugo Baeta - Completion: How do you measure a year?](https://rybotron.github.io/wnm498genart_f14/week10/homework/baeta_week10/hugobaeta-final-proposal.pdf)
+* [Hugo Baeta - Completion: How do you measure a year?](https://rybotron.github.io/wnm498genart_f14/week10/homework/baeta_week10/hugobaeta-final-proposal.pdf)
 * [Emilee Serafine] (http://rybotron.github.io/wnm498genart_f14/week10/homework/Emilee_week10)
 * [Scott Brookshire And Ryan Jones] (http://rybotron.github.io/wnm498genart_f14/week10/Scott&Ryan/)
 * [Alexis Britt] (https://github.com/rybotron/wnm498genart_f14/week10/homework/britt_week10)
