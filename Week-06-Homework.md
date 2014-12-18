@@ -29,3 +29,4 @@ Lastly, add color to your elements and background that fit mood and vibe of the 
 * [Sam Evans] (http://rybotron.github.io/wnm498genart_f14/week06/homework/sam_evans_week6)
 * [Hugo Baeta] (http://rybotron.github.io/wnm498genart_f14/week06/homework/baeta_week06/)
 * [Scott Brookshire] (http://rybotron.github.io/wnm498genart_f14/week06/homework/brookshire_week6/)
+* [Alexis Britt] (http://rybotron.github.io/wnm498genart_f14/week06/homework/britt_week6/)
