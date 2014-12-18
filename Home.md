@@ -24,3 +24,4 @@
 * [Week 09 Homework](https://github.com/rybotron/wnm498genart_f14/wiki/Week-09-Homework)
 * [Week 10 Homework](https://github.com/rybotron/wnm498genart_f14/wiki/Week-10-Homework)
 * [Week 12 Homework](https://github.com/rybotron/wnm498genart_f14/wiki/Week-11-Homework)
+* [Final Projects](https://github.com/rybotron/wnm498genart_f14/wiki/Final-Presentations)
